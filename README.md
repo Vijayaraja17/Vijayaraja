@@ -1,4 +1,4 @@
-# Vijayaraja
+# About ME
 # Hi 👋, I'm Vijayaraja S
 ### Aspiring Data Scientist | Machine Learning | Data Analytics
 
